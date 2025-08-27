@@ -1,0 +1,16 @@
+{
+  "folders": [
+	{
+		"path": "../proekt"
+	},
+	{
+		"path": "."
+	},
+	{
+		"path": "../Lebanon"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "проект2"
+  }
+}
